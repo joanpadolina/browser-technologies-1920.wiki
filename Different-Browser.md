@@ -43,7 +43,7 @@ When you reached the form page you can only navigate on the first page. The seco
 
 **Possible solutions** 
 
-Because of this problem it't not clear but after research I found out it's a Mac os kind of thing. The following links show you how to activate the tab option through websites.
+Because of this problem it's not clear but after research I found out it's a Mac os kind of thing. The following links show you how to activate the tab option through websites.
 [Firefox MacOS tab navigation](https://stackoverflow.com/questions/11704828/how-to-allow-keyboard-focus-of-links-in-firefox/11713537)
 
 
