@@ -10,7 +10,7 @@ The Basic styling and javascript is working there is no difference in the height
 
 When image is disabled the structure of the webapp remains stable. There is no difference in the skeleton so this is a good thing. Because the image has a set of width and height the structure is untouched.
 
-<img src="./readme%20assets/img%20off.png">
+![imgof](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/img%20off.png)
 
 The only downside of removing te image is of the ALT tag that is not there. This is a important thing to remember for upcomming assignments.
 
@@ -19,25 +19,25 @@ The app has only one font and this a basic font that every os knows. Which makes
 
 
 ### Color and Colorblindness
-<img src="./readme%20assets/colortest1.png">
-<img src="./readme%20assets/color2.png">
+![color1](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/colortest1.png)
+![color2](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/color2.png)
 
-When testing for color blindness there is no big difference in the contrast. Maybe the search button is a little to dark for some. But this depends on the eyesight it self. For the form it is still readable and you know the difference between the first and the last page.
+When testing for color blindness there is no big difference in the contrast. Maybe the search button is a little too dark for some. But this depends on the eyesight it self. For the form it is still readable and you know the difference between the first and the last page.
 
-This test is done through the browser with [Colorblind test]('https://www.toptal.com/designers/colorfilter/').
+This test is done through the browser with [Color-blind test]('https://www.toptal.com/designers/colorfilter/').
 
 ### Mouse and trackpad
 
-I came accros a problem while trying to navigate through the webapp with only the keyboard. Both engine wont let me go to the content and bring me straight back to the browser url.
+I came across a problem while trying to navigate through the webapp with only the keyboard. Both engine wont let me go to the content and bring me straight back to the browser url.
 *seen below*
 
-<img src="./readme%20assets/firefoxtabs.gif">
+![firefoxtabs](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/firefoxtabs.gif)
 
 <hr>
 
 **The goal was to be able to read the content and **Brave** did the job which firefox couldn't.**
 
-<img src="./readme%20assets/bravekeys.gif">
+![bravekeys](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/bravekeys.gif)
 
 When you reached the form page you can only navigate on the first page. The second behind it won't work because of the animation that is set on an element. This can be updated to put a button that says next page. 
 
@@ -49,12 +49,12 @@ Because of this problem it't not clear but after research I found out it's a Mac
 
 ### Slow internet
 
-The API of the Oba doesn't change when the internet slows down. The data will be loaded at a slower rate but you get content relatively fast even on the lowest 3g mode.
+The API of the OBA doesn't change when the internet slows down. The data will be loaded at a slower rate but you get content relatively fast even on the lowest 3g mode.
 
 
 ### Javascript turned of
 
-<img src="./readme%20assets/withoutjs.png">
+![withoutjs](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/withoutjs.png)
 
 The page without javascript is just a page with a background image. The main data fetch is turned of so the data wont be loaded. 
 
