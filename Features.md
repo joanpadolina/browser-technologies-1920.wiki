@@ -75,9 +75,8 @@ De feature kan ook niks zonder internet en is dus niet toegankelijk als je slech
  
 * Website without javascript
 
-<img src="./readme%20assets/weer.png">
-<img src="./readme%20assets/weer2.png">
-
+![weer1](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/weer.png)
+![weer2](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/weer2.png)
 www.weer.nl
 
 Weather api is being loaded through javascript. If javascript is turned of a lot of information is denied or not loaded. Also images won't load anymore. The downside is mainly of not knowing what weather it will be and where.
