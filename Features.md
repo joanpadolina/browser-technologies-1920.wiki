@@ -49,7 +49,7 @@ https://www.searchenginepeople.com/blog/stats-no-javascript.html
 
 Aresearch in 2010 showed how many users has turned of javascript whilst visiting the populair website Yahoo!. The website has been visited by many people and the donut diagram shows that only 2% has javascript turn of.
 
-<img src="./readme%20assets/yahoo.png">
+![yahoo](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/yahoo.png)
 
 This would be 200 out of 10.000 visitors. So you'll wonder if it's worth changing for that group of people and why would you change it?
 The only thing they are missing are some interaction or functionalities.
@@ -58,16 +58,16 @@ The only thing they are missing are some interaction or functionalities.
 https://gds.blog.gov.uk/2013/10/21/how-many-people-are-missing-out-on-javascript-enhancement/
  
 
-<img src="./readme%20assets/ukscreen.png">
+![ukscreen](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/ukscreen.png)
 
-An article from UK is actualy almost the same as from the article of 2010. The only difference is the year. This one is released on 2013.
+An article from UK is actually almost the same as from the article of 2010. The only difference is the year. This one is released on 2013.
 
 1.1% is 1 out of 93 people from the UK.
  
  
 * How to test this
 
-The feature can be turned of using Web Dev tools in chrome. This is a plugin from chrome.
+The feature can be turned off using Web Dev tools in chrome. This is a plugin from chrome.
 
 <!-- 
 Deze features heb ik uitgezet door de chrome web dev plugin te downloaden en bepaalde css of js elementen uit te zetten.
