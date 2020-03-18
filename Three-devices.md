@@ -1,8 +1,8 @@
 
 # Three devices
 
-<img src="./readme%20assets/pic.jpg">
-<img src="./readme%20assets/pic1.jpg">
+![ppic1](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/pic.jpg)
+![pic2](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/pic1.jpg)
 
 ## iPod
 
@@ -22,9 +22,9 @@ The input search has an auto zoom if clicked. This will make everything a lot bi
 
 **Tips and Tricks**
 
-Because the oba app depends on Javascript the page won't render any data. This because of the new method of fetching through Javascript. Some older browser don't detect newer methods. A work-a-round of this problem can be to fetch the api through the server. So the data can be rendered clientside.
+Because the oba app depends on Javascript the page won't render any data. This because of the new method of fetching through Javascript. Some older browser don't detect newer methods. A work-a-round of this problem can be to fetch the api through the server. So the data can be rendered client-side.
 
-For the css it's probably the same problem. The key here is to use semantic html to give the user atleast the feedback they expect. So if for the forms, show it underneath easy fieldset and don't create javascript activated keys as a progressive disclosures. 
+For the css it's probably the same problem. The key here is to use semantic html to give the user at least the feedback they expect. So if for the forms, show it underneath easy fieldset and don't create javascript activated keys as a progressive disclosures. 
 
 
 
