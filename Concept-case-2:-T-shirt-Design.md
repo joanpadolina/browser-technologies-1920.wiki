@@ -11,14 +11,17 @@ This project is gonna be html css based first and if that works, javascript woul
 
 In the following sketch I've drawn a step-by-step flow how I see the app come together.
 
-**HTML** 
+__HTML // functional, reliable layer__
+
 First would be a basic form-base that gathers all the information for the custom shirt. The focus lies on the semantic HTML so every device can reach the endpoint, making a shirt of their choice.
 
-**CSS** 
+__CSS // usable layer__
+
 would give the user more feedback during the setup of the design. This can be by showing the options in a more UX/UI friendly design. Showing the colours they can pick and the overal look and feel of the application.
 
-**Javascript** 
-is gonna enhance the application by adding a real-time event. When data changes so would de end results. This is then visible for the user.
+__Javascript // enhanced layer__
+
+Is gonna enhance the application by adding a real-time event. When data changes so would de end results. This is then visible for the user.
 
 ![sketch all](https://i.imgur.com/ExxA9tG.jpg)
 
