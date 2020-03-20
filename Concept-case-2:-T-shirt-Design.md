@@ -21,7 +21,7 @@ would give the user more feedback during the setup of the design. This can be by
 
 __Javascript // enhanced layer__
 
-Is gonna enhance the application by adding a real-time event. When data changes so would de end results. This is then visible for the user.
+Is gonna enhance the application by adding a real-time event. User can see what's being change and give a beter feedback. This way it's easier to manage more design ideas for the shirt.
 
 ![sketch all](https://i.imgur.com/ExxA9tG.jpg)
 
