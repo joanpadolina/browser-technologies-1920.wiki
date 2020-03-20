@@ -18,6 +18,8 @@ First would be a basic form-base that gathers all the information for the custom
 __CSS // usable layer__
 
 would give the user more feedback during the setup of the design. This can be by showing the options in a more UX/UI friendly design. Showing the colours they can pick and the overal look and feel of the application.
+Note that some devices like an android phone wont be able to use some of the psudeo classes such as hover. Don't depend entirely on this psuedo or some interaction would be missed. 
+
 
 __Javascript // enhanced layer__
 
