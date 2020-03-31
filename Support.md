@@ -31,6 +31,13 @@ Mobile Safari/537.36
 ```
 
 ## CSS
+![Imgur](https://i.imgur.com/u7yX2bz.png)
+The main problem with the accessibility  were incorrectly use of label. Some of the inputs didn't have a label so main reason you should always use label are for the screen readers. 
+The other problem it came across are contrast difference between background and text content. Also this was a choice to leave the colourful button to a more dimmed background so the text would pop more.
+### Bad
+![Imgur](https://i.imgur.com/nNEdavW.png)
+
+
 
 ```css
 width:auto;
@@ -47,10 +54,6 @@ To fix this all you can do is use:
 margin-right:auto;`
 ![Imgur](https://i.imgur.com/QPjUwi3.png)
 
-
-## Javascript
-
-### - • AddEventListener
 
 ## Screen Reader
 ![Imgur](https://i.imgur.com/CQqfOdP.png)
