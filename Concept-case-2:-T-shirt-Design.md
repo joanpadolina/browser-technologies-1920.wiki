@@ -41,4 +41,4 @@ Is gonna enhance the application by adding a real-time event. User can see what'
 
 ![sketch2](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/sketch2.jpeg)
 
-##[Up next: Support on browsers]()
+## [Up next: Layers](https://github.com/joanpadolina/browser-technologies-1920/wiki/Layering)
