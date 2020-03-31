@@ -24,7 +24,7 @@ The app has only one font and this a basic font that every os knows. Which makes
 
 When testing for color blindness there is no big difference in the contrast. Maybe the search button is a little too dark for some. But this depends on the eyesight it self. For the form it is still readable and you know the difference between the first and the last page.
 
-This test is done through the browser with [Color-blind test]('https://www.toptal.com/designers/colorfilter/').
+This test is done through the browser with [Color-blind test](https://www.toptal.com/designers/colorfilter/).
 
 ### Mouse and trackpad
 
