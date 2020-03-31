@@ -1,6 +1,17 @@
-# Introduction
+# Table of Contents
+1. [Browsers](#browsers)
+1. [Styling](#css)
+1. [Screenreader](#screenreader)
+1. [Colorblind](#colorblindness)
+1. [Conclusion](#conclusion)
 
-## Browser test 
+## Introduction
+
+This subject covers the pains and gain while styling and enhancing the T-shirt application. 
+
+
+
+## Browsers 
 
 This project is gonna be tested on different browsers. To get a better grip on browser tech I've chosen to test it with: 
 * Chrome
@@ -70,11 +81,14 @@ margin-right:auto;`
 
 
 ## Screen Reader
-![Imgur](https://i.imgur.com/CQqfOdP.png)
 
 Screen readers are a pain to control if you don't know how to navigate through the page.
 What stands out the most from the test that there is a lot of repeating content. In this case are the Radio-button a little to much. 
 If you could close your eyes and try to navigate it's hard to find which of the labels you're clicking on. Because of the setup of the code giving de radio button a value and the label with the same value you get the same text twice. Also the styling is depending on the label to be clicked on. 
+
+![Imgur](https://i.imgur.com/CQqfOdP.png)
+
+But overal, some information are correctly given, which tells the HTML is somewhat semantic.
 
 
 ## Colorblindness
