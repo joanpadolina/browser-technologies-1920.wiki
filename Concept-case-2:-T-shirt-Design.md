@@ -7,6 +7,10 @@ The case I choose follows:
 When you visit the application the user has control on how to design his or her t-shirt. The app uses a form based to get the input from the user.
 This project is gonna be html css based first and if that works, javascript would be use to enhance the features provided. 
 
+## Problem
+
+For this case the problem can be that the application need to rely on javascript to get data and render them for the user. For the form that has to be filled in you can't use localStorage to temporarily save it, this too is disabled then. The data need to be store somewhere for user the create and update but shouldn't be to time consuming. Creating and login in to an account just for designing a T-shirt is a step to far. So it has to be something else. 
+
 ## Sketch 1
 
 In the following sketch I've drawn a step-by-step flow how I see the app come together.
