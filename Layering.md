@@ -38,3 +38,5 @@ Even though the test are not completely solid, missing old devices, the main fun
 What I've noticed working in layers are the time spend on the first layer. Because I've use mondodb to store data this was, in the end, not needed. But I wanted to so can't really argue with that. Anyways, the hard part was setting up the basic. I've never worked like that before. I mostly work on html with css on the side to see how things fits. But then again, some parts are gonna be left off eventually. 
 
 So this round went a little better and got the layers I wanted from the beginning.
+
+## [Next: Support and Screenreader]()
