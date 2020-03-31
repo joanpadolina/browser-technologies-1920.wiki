@@ -34,9 +34,23 @@ Mobile Safari/537.36
 ![Imgur](https://i.imgur.com/u7yX2bz.png)
 The main problem with the accessibility  were incorrectly use of label. Some of the inputs didn't have a label so main reason you should always use label are for the screen readers. 
 The other problem it came across are contrast difference between background and text content. Also this was a choice to leave the colourful button to a more dimmed background so the text would pop more.
+
 ### Bad
+![Imgur](https://i.imgur.com/iw6Tjhs.png)
+
+### Better
 ![Imgur](https://i.imgur.com/nNEdavW.png)
 
+For extra contrast I've added a stroke incase the background for some reason bugged or changed by the user:
+
+```css
+@supports (-webkit-text-stroke: 1px black) {
+    label,legend {
+      -webkit-text-stroke: .1px white;
+      -webkit-text-fill-color: black;
+    }
+  }
+```
 
 
 ```css
