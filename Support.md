@@ -21,16 +21,15 @@ To fix this all you can do is use:
 `margin-left:auto;
 margin-right:auto;`
 ![Imgur](https://i.imgur.com/QPjUwi3.png)
-### - • Psuedo Elements
-
-### - • Media Print
-
-### - • Font Face
-
-### - • Media queries
 
 
 ## Javascript
 
 ### - • AddEventListener
 
+## Screen Reader
+![Imgur](https://i.imgur.com/CQqfOdP.png)
+
+Screen readers are a pain to control if you don't know how to navigate through the page.
+What stand out the most from the test that there is a lot of repeating content. In this case are the Radio-button a little to much. 
+If you could close your eyes and try to navigate it's hard to find which of the labels you're clicking on. Because of the setup of the code giving de radio button a value and the label with the same value you get the same text twice. Also the styling is depending on the label to be clicked on. 
