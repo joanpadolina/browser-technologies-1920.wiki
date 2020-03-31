@@ -10,20 +10,14 @@ Chrome 80 on macOS Catalina 10.15
 Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.149 Safari/537.36
 ```
 
-* Brave
-```
-Chrome 80 on macOS Catalina 10.15
-Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_2) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.149 Safari/537.36
-```
 * Firefox
 ```
 Firefox 74.0 on macOS Catalina 10.15
 Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:74.0) Gecko/20100101 Firefox/74.0
 ```
-* If the outcome is too much a-like, I'll add Safari to the test.
+* Internet Explorer
 ```
-Safari 13.0.4 on macOS Catalina 10.15
-Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_2) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.4 Safari/605.1.15
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36 Edge/16.16299
 ```
 
 For devices:
@@ -34,10 +28,6 @@ mozilla/5.0 (linux; Android 9; ONEPLUS A3003)
 AppleWebkit/537.36 (KHTML, like Gecko)
 Chrome/80.0.3987.149
 Mobile Safari/537.36
-```
-```
-You are using Edge 16 on Windows 10
-Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36 Edge/16.16299
 ```
 
 ## CSS
