@@ -73,12 +73,18 @@ margin-right:auto;`
 ![Imgur](https://i.imgur.com/CQqfOdP.png)
 
 Screen readers are a pain to control if you don't know how to navigate through the page.
-What stand out the most from the test that there is a lot of repeating content. In this case are the Radio-button a little to much. 
+What stands out the most from the test that there is a lot of repeating content. In this case are the Radio-button a little to much. 
 If you could close your eyes and try to navigate it's hard to find which of the labels you're clicking on. Because of the setup of the code giving de radio button a value and the label with the same value you get the same text twice. Also the styling is depending on the label to be clicked on. 
 
 
 ## Colorblindness
-For the color blindness test I've run the application through the website and it shows what people see with other viewing. The colours are pretty useless if you see 
+
+For the color blindness test I've run the application through the website and it shows what people see with other viewing. The colours used are pretty useless if you have red/green color blindness. But then again you are suppose to see colours. So the contrast plays a roll here. Which I've edited when I've run Audit in chrome through the site. It did pay off eventually.
 
 ![color1](https://i.imgur.com/8hZma0K.png)
+
+The grayscale i a little harder to see but you definitely see a difference between the back and the text content. Although the the logo's of the heroes are unreadable right now. But thank god for the label.
+
+I was considering to remove the label text to only show the icons but I'm glad I didn't go through with it.
+
 ![color2](https://i.imgur.com/88AMQbd.png)
