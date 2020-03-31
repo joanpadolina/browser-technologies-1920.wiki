@@ -88,3 +88,14 @@ The grayscale i a little harder to see but you definitely see a difference betwe
 I was considering to remove the label text to only show the icons but I'm glad I didn't go through with it.
 
 ![color2](https://i.imgur.com/88AMQbd.png)
+
+## Conclusion 
+
+The application has his pros and cons. The ways this has to be researched was a lot. Reading in to it, looking if browsers supports things. You were forced to always check if things are supported like, flex or grid or even gradients. But we've come to an era where things are being normalised and most of it is supported by modern browsers and devices. But the older ones are left behind, if you always use modern solutions for modern problems, then for sure some user cannot acces the application. 
+So looking back, the styling and things I've used are basics because somehow, you tend to avoid things if a lot of browsers won't support them, yet or never. 
+
+The hard part is creating a website friendly for blind users. This has to be so detailed and semantic because they depend on this. I still don't understand how the even navigate through the pages and to listen carefully what the voice is telling you. When I tried this, I really couldn't understand what for the command, which is why I got stuck for some time trying to navigate on my own page.
+
+So in the end, think think think. What are you making? For who is it and what is their goal.
+Set up the basic, make it work first before styling and adding some enhancement.
+
