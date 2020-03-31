@@ -39,4 +39,4 @@ What I've noticed working in layers are the time spend on the first layer. Becau
 
 So this round went a little better and got the layers I wanted from the beginning.
 
-## [Next: Support and Screenreader](https://github.com/joanpadolina/browser-technologies-1920/wiki/Support)
+## [Next: Supports](https://github.com/joanpadolina/browser-technologies-1920/wiki/Support)
