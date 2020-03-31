@@ -75,3 +75,10 @@ margin-right:auto;`
 Screen readers are a pain to control if you don't know how to navigate through the page.
 What stand out the most from the test that there is a lot of repeating content. In this case are the Radio-button a little to much. 
 If you could close your eyes and try to navigate it's hard to find which of the labels you're clicking on. Because of the setup of the code giving de radio button a value and the label with the same value you get the same text twice. Also the styling is depending on the label to be clicked on. 
+
+
+## Colorblindness
+For the color blindness test I've run the application through the website and it shows what people see with other viewing. The colours are pretty useless if you see 
+
+![color1](https://i.imgur.com/8hZma0K.png)
+![color2](https://i.imgur.com/88AMQbd.png)
