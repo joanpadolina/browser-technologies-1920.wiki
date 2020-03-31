@@ -9,7 +9,7 @@ This project is gonna be html css based first and if that works, javascript woul
 
 ## Problem
 
-For this case the problem can be that the application need to rely on javascript to get data and render them for the user. For the form that has to be filled in you can't use localStorage to temporarily save it, this too is disabled then. The data need to be store somewhere for user the create and update but shouldn't be to time consuming. Creating and login in to an account just for designing a T-shirt is a step to far. So it has to be something else. 
+For this case the problem can be that the application need to rely on javascript to get data and render them for the user. For the form that has to be filled in you can't use localStorage to temporarily save it, this is also disabled. The data needs to be stored somewhere for user to create and update their designs and it shouldn't be to time consuming. Creating logins for designing a T-shirt might be unnecessary . So it has to be something else. 
 
 ## [Read how I solved this problem](https://github.com/joanpadolina/browser-technologies-1920/wiki/Layering)
 
