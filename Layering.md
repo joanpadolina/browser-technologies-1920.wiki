@@ -1,6 +1,6 @@
 ![layer](https://media.giphy.com/media/XMgCFjsCSARxK/giphy.gif)
 
-Here we go! Back to basic keep it simple and eye on the price. Make a cute nerdy-tshirt design fully customizable. 
+Here we go! Back to basic keep it simple and eyes on the price. Make a cute nerdy-tshirt design fully customizable. 
 
 ## HTML ONLY
 ![html](https://github.com/joanpadolina/browser-technologies-1920/blob/master/readme%20assets/screens/html_mongodb.gif)
