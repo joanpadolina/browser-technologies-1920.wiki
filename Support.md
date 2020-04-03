@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Browsers](#browsers)
 1. [Styling](#css)
+1. [AddEvent](#js)
 1. [Screenreader](#screenreader)
 1. [Colorblind](#colorblindness)
 1. [Conclusion](#conclusion)
@@ -78,6 +79,23 @@ To fix this all you can do is use:
 `margin-left:auto;
 margin-right:auto;`
 ![Imgur](https://i.imgur.com/QPjUwi3.png)
+
+## JS
+Because this project uses some event handlers like `addEventListeners` IE8 or older won't support this. Instead they support `attachEvent`.
+
+```js
+if (document.addEventListener) {
+    text.addEventListener('input', () => {
+        h2.innerHTML = text.value
+    })
+} else if (document.attachEvent) {
+    text.attachEvent('onchange', () => {
+        h2.innerHTML = text.value
+    })
+}
+```
+
+The only down-side is knowing if this is working. I'm not able to test the older version of windows IE. I know for fact after reading some stackoverflow tutorials that if you have and 'click' in you event, this has to be change to `onclick` with attachEvent. While `input` and `change` are practically the same I figured `onchange` is the best practice in my case
 
 
 ## Screen Reader
