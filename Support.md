@@ -89,13 +89,13 @@ if (document.addEventListener) {
         h2.innerHTML = text.value
     })
 } else if (document.attachEvent) {
-    text.attachEvent('onchange', () => {
+    text.attachEvent('oninput', () => {
         h2.innerHTML = text.value
     })
 }
 ```
 
-The only down-side is knowing if this is working. I'm not able to test the older version of windows IE. I know for fact after reading some stackoverflow tutorials that if you have and 'click' in you event, this has to be change to `onclick` with attachEvent. While `input` and `change` are practically the same I figured `onchange` is the best practice in my case
+After reading some stackoverflow tutorials that if you have and 'click' in you event, this has to be change to `onclick` with attachEvent. So I figured attaching `oninput` is the best practice in my case.
 
 
 ## Screen Reader
